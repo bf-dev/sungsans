@@ -1,0 +1,28 @@
+/* SungSans — full web fonts */
+
+@font-face {
+  font-family: 'SungSans';
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/woff2/SungSans-Thin.woff2') format('woff2'),
+       url('../fonts/ttf/SungSans-Thin.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SungSans';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/woff2/SungSans-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/SungSans-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SungSans';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/woff2/SungSans-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/SungSans-Bold.ttf') format('truetype');
+}
